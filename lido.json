@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "source": "https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/activities-at-hampstead-heath/swimming-at-hampstead-heath/water-temperatures",
-  "lido": 7,
-  "ladies": 7,
-  "mens": 7,
+  "lido": 6,
+  "ladies": 6,
+  "mens": 6,
   "mixed": null,
-  "estimate": 6.5,
-  "estimate_date": "2026-11-29",
+  "estimate": 6.0,
+  "estimate_date": "2026-11-30",
   "status": "we are open as usual",
   "hours": {
     "season": "Winter",
